@@ -1,0 +1,30 @@
+strategy,reason,days,examples
+contract + rules,null passenger_count,7,2025-06-23 2025-06-24 2025-06-25
+contract + rules,fare outside 0-500,2,2025-04-14 2025-05-10
+contract + rules,dropoff before pickup,1,2025-06-06
+drift,p50 fare_amount,68,2025-04-02 2025-04-04 2025-04-06
+drift,p95 fare_amount,23,2025-04-06 2025-04-20 2025-04-27
+drift,p95 trip_distance,14,2025-04-19 2025-04-20 2025-05-04
+drift,p50 trip_distance,6,2025-04-20 2025-05-25 2025-05-26
+drift,null share passenger_count,1,2025-06-30
+layered,p50 fare_amount,68,2025-04-02 2025-04-04 2025-04-06
+layered,p95 fare_amount,23,2025-04-06 2025-04-20 2025-04-27
+layered,p95 trip_distance,14,2025-04-19 2025-04-20 2025-05-04
+layered,row count,8,2025-04-08 2025-05-11 2025-05-14
+layered,null passenger_count,7,2025-06-23 2025-06-24 2025-06-25
+layered,p50 trip_distance,6,2025-04-20 2025-05-25 2025-05-26
+layered,fare outside 0-500,2,2025-04-14 2025-05-10
+layered,dropoff before pickup,1,2025-06-06
+layered,null share passenger_count,1,2025-06-30
+rolling drift,p50 fare_amount,14,2025-05-17 2025-05-18 2025-05-20
+rolling drift,p50 trip_distance,8,2025-04-19 2025-04-20 2025-04-27
+rolling drift,null share passenger_count,3,2025-05-14 2025-05-22 2025-06-06
+rolling drift,p95 fare_amount,2,2025-04-06 2025-04-20
+strict rules,fare outside 0-500,91,2025-04-01 2025-04-02 2025-04-03
+strict rules,null passenger_count,91,2025-04-01 2025-04-02 2025-04-03
+strict rules,dropoff before pickup,84,2025-04-01 2025-04-02 2025-04-03
+strict rules,distance outside 0-100,40,2025-04-02 2025-04-03 2025-04-05
+tolerant rules,null passenger_count,7,2025-06-23 2025-06-24 2025-06-25
+tolerant rules,fare outside 0-500,2,2025-04-14 2025-05-10
+tolerant rules,dropoff before pickup,1,2025-06-06
+volume,row count,8,2025-04-08 2025-05-11 2025-05-14

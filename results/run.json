@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "reference_days": 90,
+  "evaluation_days": 91,
+  "rows_used": 303296,
+  "rows_outside_their_month": {
+    "2025-01": 43,
+    "2025-02": 19,
+    "2025-03": 11,
+    "2025-04": 12,
+    "2025-05": 10,
+    "2025-06": 16
+  },
+  "months": {
+    "2025-01": {
+      "median_fare": 13.5,
+      "median_distance": 1.74,
+      "mean_distance": 21.53,
+      "max_distance": 84731.57,
+      "negative_fares": 150,
+      "null_passenger_share": 0.038
+    },
+    "2025-02": {
+      "median_fare": 13.5,
+      "median_distance": 1.78,
+      "mean_distance": 15.24,
+      "max_distance": 111597.19,
+      "negative_fares": 162,
+      "null_passenger_share": 0.054
+    },
+    "2025-03": {
+      "median_fare": 13.58,
+      "median_distance": 1.86,
+      "mean_distance": 15.5,
+      "max_distance": 147993.11,
+      "negative_fares": 155,
+      "null_passenger_share": 0.069
+    },
+    "2025-04": {
+      "median_fare": 14.2,
+      "median_distance": 1.9,
+      "mean_distance": 17.97,
+      "max_distance": 143684.91,
+      "negative_fares": 133,
+      "null_passenger_share": 0.061
+    },
+    "2025-05": {
+      "median_fare": 14.2,
+      "median_distance": 1.92,
+      "mean_distance": 20.32,
+      "max_distance": 170400.15,
+      "negative_fares": 175,
+      "null_passenger_share": 0.059
+    },
+    "2025-06": {
+      "median_fare": 14.2,
+      "median_distance": 2.03,
+      "mean_distance": 10.12,
+      "max_distance": 77463.55,
+      "negative_fares": 156,
+      "null_passenger_share": 0.077
+    }
+  }
+}
