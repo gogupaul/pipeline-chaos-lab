@@ -50,7 +50,8 @@ A check that cannot run because a column is missing or has the wrong type counts
 
 From one run with seed 42: 90 reference days, 91 evaluation days. "Detection" is the unweighted
 mean over the 17 faults of the share of days alerted. "False alarms" is the share of the 91
-uncorrupted days alerted.
+uncorrupted days alerted. "Difference" is detection minus false alarms, as a fraction; higher is
+better.
 
 | Strategy | Detection | False alarms | Difference |
 |---|---:|---:|---:|
