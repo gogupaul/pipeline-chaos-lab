@@ -1,5 +1,7 @@
 # Pipeline chaos lab
 
+![Pipeline chaos lab: headline result](docs/banner.png)
+
 **Question: if I break a data feed on purpose, which data quality checks notice, and how often do
 they cry wolf?**
 
